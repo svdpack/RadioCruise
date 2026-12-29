@@ -7,7 +7,7 @@ change that adds interface text adds it in all eight languages, and every screen
 
 | # | change-id | Title | Depends on | Status |
 |---|---|---|---|---|
-| 1 | project-foundation | Workspace, ignore rules, config and state contracts, translation files with key check, Memory Bank, technical docs, ADRs, MIT licence | — | todo |
+| 1 | project-foundation | Workspace, ignore rules, config and state contracts, translation files with key check, Memory Bank, technical docs, ADRs, MIT licence | — | proposed |
 | 2 | publish-preparation | README in English and Ukrainian, removal contact, final private-data check, CI for Ubuntu and macOS compilation | project-foundation | todo |
 | 3 | player-mpv-core | mpv child process over JSON IPC that tolerates invalid text, playback states, local test server | project-foundation | todo |
 | 4 | playback-recovery | Drop and stall detection, reconnection, reserve addresses, offline state, outage log | player-mpv-core | todo |

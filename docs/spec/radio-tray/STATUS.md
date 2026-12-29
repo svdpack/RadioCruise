@@ -1,12 +1,12 @@
 ---
 feature: radio-tray
 title: RadioCruise
-status: design
+status: building
 frontend: complex
 design_status: approved
 design_approved_at: 2026-12-29T20:34:59+00:00
-current_change:
-updated: 2026-12-29T21:00:07+00:00
+current_change: project-foundation
+updated: 2026-12-29T21:05:29+00:00
 ---
 # RadioCruise — status
 
@@ -36,3 +36,4 @@ Keep approval evidence and parser fields/phase checkboxes intact. -->
 - 2026-12-29T20:26:03+00:00 — prototype 3 after the second round of feedback, waiting for explicit approval
 - 2026-12-29T20:34:59+00:00 — owner approved the design in chat ("I approve the design", translated): prototype 3
 - 2026-12-29T21:00:07+00:00 — the owner named the project account `svdpack`: commit author and identifier `io.github.svdpack.radiocruise`
+- 2026-12-29T21:05:29+00:00 — OpenSpec change project-foundation proposed; no code yet, waiting for the owner's request to start coding, the starting My stations and system packages (task 5.1)
