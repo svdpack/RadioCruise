@@ -1,0 +1,48 @@
+{
+  "brand": {
+    "graphite": "#101214",
+    "silver": "#F2F3F5",
+    "wave": "#4AAEFF",
+    "signal": "#FF902B"
+  },
+  "light": {
+    "bg": "#F3F6FA",
+    "surface": "#FFFFFF",
+    "hover": "#E9EFF6",
+    "text": "#142235",
+    "muted": "#52647A",
+    "line": "#D7E0EB",
+    "outline": "#758399",
+    "primary": "#0965BC",
+    "primary-hover": "#0656A6",
+    "primary-pressed": "#074789",
+    "on-primary": "#FFFFFF",
+    "selection": "#E1EFFF",
+    "focus": "#0059B2",
+    "live": "#AC4700",
+    "live-bg": "#FFF0DC",
+    "success": "#147047",
+    "warning": "#855600",
+    "error": "#B5233B"
+  },
+  "dark": {
+    "bg": "#101419",
+    "surface": "#1A2028",
+    "hover": "#252E38",
+    "text": "#F1F5F9",
+    "muted": "#ABBBCE",
+    "line": "#323E4C",
+    "outline": "#7F91A7",
+    "primary": "#59B6FF",
+    "primary-hover": "#80C8FF",
+    "primary-pressed": "#3AA2F1",
+    "on-primary": "#0B1C2C",
+    "selection": "#153453",
+    "focus": "#82CEFF",
+    "live": "#FF9B40",
+    "live-bg": "#392617",
+    "success": "#67D8A5",
+    "warning": "#FFD579",
+    "error": "#FF8996"
+  }
+}

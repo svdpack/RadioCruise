@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "checkedFrom": "PT",
+  "method": "HTTP GET, ffprobe, 6 s decode with volumedetect",
+  "stations": [
+    {
+      "id": "fresh-ca",
+      "sources": [
+        {
+          "url": "https://live.leanstream.co/CHAYFM-MP3",
+          "origin": "radio-browser",
+          "stationUuid": "9621c2a8-0601-11e8-ae97-52543be04c81",
+          "codec": "mp3",
+          "bitrateKbps": 128,
+          "hls": false,
+          "checkedAt": "2026-12-29T17:39:42Z",
+          "status": "ok",
+          "note": "Catalog lists the http:// form; https works"
+        },
+        {
+          "url": "https://live.leanstream.co/CHAYFM",
+          "origin": "manual",
+          "stationUuid": null,
+          "codec": "aac",
+          "bitrateKbps": 57,
+          "hls": false,
+          "checkedAt": "2026-12-29T17:37:14Z",
+          "status": "ok",
+          "note": "Headers and bytes checked, not decoded"
+        }
+      ]
+    },
+    {
+      "id": "kiss-pt",
+      "sources": [
+        {
+          "url": "https://nl.digitalrm.pt:8024/stream",
+          "origin": "broadcaster",
+          "stationUuid": null,
+          "codec": "mp3",
+          "bitrateKbps": 128,
+          "hls": false,
+          "checkedAt": "2026-12-29T17:39:54Z",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "comercial-pt",
+      "sources": [
+        {
+          "url": "https://stream-icy.rayo.pt/comercial.aac",
+          "origin": "broadcaster",
+          "stationUuid": null,
+          "codec": "aac",
+          "bitrateKbps": 128,
+          "hls": false,
+          "checkedAt": "2026-12-29T17:40:17Z",
+          "status": "ok"
+        },
+        {
+          "url": "https://stream-hls.rayo.pt/comercial.aac/playlist.m3u8",
+          "origin": "broadcaster",
+          "stationUuid": null,
+          "codec": "aac",
+          "bitrateKbps": 127,
+          "hls": true,
+          "checkedAt": "2026-12-29T17:40:00Z",
+          "status": "ok"
+        },
+        {
+          "url": "https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8",
+          "origin": "radio-browser",
+          "stationUuid": "2b501db4-e4b6-4106-9670-9875536f70f1",
+          "codec": "aac",
+          "bitrateKbps": 127,
+          "hls": true,
+          "checkedAt": "2026-12-29T17:40:06Z",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "cidade-pt",
+      "sources": [
+        {
+          "url": "https://stream-icy.rayo.pt/cidade.aac",
+          "origin": "broadcaster",
+          "stationUuid": "f892effa-69e0-4e29-9ab4-1d2a53130d14",
+          "codec": "aac",
+          "bitrateKbps": 128,
+          "hls": false,
+          "checkedAt": "2026-12-29T17:40:29Z",
+          "status": "ok"
+        },
+        {
+          "url": "https://stream-hls.rayo.pt/cidade.aac/playlist.m3u8",
+          "origin": "broadcaster",
+          "stationUuid": null,
+          "codec": "aac",
+          "bitrateKbps": 127,
+          "hls": true,
+          "checkedAt": "2026-12-29T17:40:35Z",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "rfm-pt",
+      "sources": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC_SC",
+          "origin": "radio-browser",
+          "stationUuid": "dfe3ebed-08cd-447a-9a58-efb8eebab9f8",
+          "codec": "aac",
+          "bitrateKbps": 64,
+          "hls": false,
+          "checkedAt": "2026-12-29T17:40:58Z",
+          "status": "ok"
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3",
+          "origin": "manual",
+          "stationUuid": null,
+          "codec": "mp3",
+          "bitrateKbps": 64,
+          "hls": false,
+          "checkedAt": "2026-12-29T17:41:08Z",
+          "status": "ok",
+          "note": "22.05 kHz, lower quality"
+        }
+      ]
+    },
+    {
+      "id": "djx-us",
+      "sources": [
+        {
+          "url": "https://live.amperwave.net/direct/alphacorporate-wdjxfmaac-ibc2",
+          "origin": "radio-browser",
+          "stationUuid": "87e8043b-53f4-4446-8876-bfe1f104058d",
+          "codec": "aac",
+          "bitrateKbps": 64,
+          "hls": false,
+          "checkedAt": "2026-12-29T17:41:22Z",
+          "status": "ok"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "name": "TSF",
+      "country": "PT",
+      "languages": [
+        "pt-PT"
+      ],
+      "url": "https://directo.tsf.pt/tsfdirecto.mp3",
+      "origin": "radio-browser",
+      "stationUuid": "cc461784-3150-4a34-81c5-2116fe024740",
+      "codec": "mp3",
+      "hls": false,
+      "checkedAt": "2026-12-29T17:42:13Z",
+      "status": "ok"
+    },
+    {
+      "name": "Rádio Renascença",
+      "country": "PT",
+      "languages": [
+        "pt-PT"
+      ],
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCA.mp3",
+      "origin": "radio-browser",
+      "stationUuid": "981f822f-198c-490f-a635-5489d9708765",
+      "codec": "mp3",
+      "hls": false,
+      "checkedAt": "2026-12-29T17:42:25Z",
+      "status": "ok"
+    },
+    {
+      "name": "RTÉ Radio 1",
+      "country": "IE",
+      "languages": [
+        "en-IE"
+      ],
+      "url": "https://icecast.rte.ie/radio1",
+      "origin": "radio-browser",
+      "stationUuid": "1692f135-2fca-4d2d-a315-5019bc890635",
+      "codec": "mp3",
+      "bitrateKbps": 160,
+      "hls": false,
+      "checkedAt": "2026-12-29T18:38:21Z",
+      "status": "ok",
+      "note": "Catalog lists the http:// form"
+    },
+    {
+      "name": "Newstalk",
+      "country": "IE",
+      "languages": [
+        "en-IE"
+      ],
+      "url": "https://edge.audioxi.com/NT",
+      "origin": "radio-browser",
+      "stationUuid": "395c7b09-6311-44d2-9593-61185e2c6b7a",
+      "codec": "mp3",
+      "bitrateKbps": 128,
+      "hls": false,
+      "checkedAt": "2026-12-29T18:38:40Z",
+      "status": "ok"
+    },
+    {
+      "name": "WNYC 93.9 FM",
+      "country": "US",
+      "languages": [
+        "en-US"
+      ],
+      "url": "https://fm939.wnyc.org/wnycfm",
+      "origin": "broadcaster",
+      "stationUuid": null,
+      "codec": "mp3",
+      "bitrateKbps": 96,
+      "hls": false,
+      "checkedAt": "2026-12-29T18:38:50Z",
+      "status": "ok",
+      "note": "Address published on wnyc.org/audio/other-formats"
+    }
+  ],
+  "removed": [
+    {
+      "id": "now-us",
+      "reason": "HTTP 403 from the test location; removed (Q-011)",
+      "checkedAt": "2026-12-29T17:41:38Z"
+    },
+    {
+      "id": "fm104-ie",
+      "reason": "terms of use conflict with a published list (Q-021)"
+    },
+    {
+      "id": "antena1-pt",
+      "reason": "terms of use limit links (Q-021)"
+    }
+  ]
+}

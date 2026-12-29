@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "presetVersion": 1,
+  "displayZone": "system",
+  "activeProfileId": "en",
+  "mode": "manual",
+  "launchAtLogin": false,
+  "playOnLaunch": false,
+  "volume": 35,
+  "stations": [
+    {
+      "id": "fresh-ca",
+      "name": "Fresh 93.1 · CHAY-FM",
+      "country": "CA",
+      "city": "Barrie",
+      "zone": "America/Toronto",
+      "languages": [
+        "en-CA"
+      ],
+      "homepage": "https://931freshradio.ca/",
+      "reference": "https://onlineradiobox.com/ca/chay/",
+      "search": [
+        "CHAY",
+        "Fresh 93.1",
+        "93.1 Fresh"
+      ],
+      "expectedHost": "931freshradio.ca",
+      "sources": []
+    },
+    {
+      "id": "kiss-pt",
+      "name": "Kiss FM Algarve 101.2",
+      "country": "PT",
+      "city": "Albufeira",
+      "zone": "Europe/Lisbon",
+      "languages": [
+        "en",
+        "pt-PT"
+      ],
+      "homepage": "https://kissfm.pt/",
+      "reference": "https://onlineradiobox.com/pt/kiss1012/",
+      "search": [
+        "Kiss FM",
+        "Kiss 101.2",
+        "Kiss Algarve"
+      ],
+      "expectedHost": "kissfm.pt",
+      "sources": []
+    },
+    {
+      "id": "comercial-pt",
+      "name": "Rádio Comercial",
+      "country": "PT",
+      "city": "Lisboa",
+      "zone": "Europe/Lisbon",
+      "languages": [
+        "pt-PT"
+      ],
+      "homepage": "https://radiocomercial.pt/",
+      "reference": "https://onlineradiobox.com/pt/comercial/",
+      "search": [
+        "Rádio Comercial",
+        "Radio Comercial"
+      ],
+      "expectedHost": "radiocomercial.pt",
+      "sources": []
+    },
+    {
+      "id": "cidade-pt",
+      "name": "Cidade FM",
+      "country": "PT",
+      "city": "Lisboa",
+      "zone": "Europe/Lisbon",
+      "languages": [
+        "pt-PT"
+      ],
+      "homepage": "https://cidade.fm/",
+      "reference": "https://onlineradiobox.com/pt/cidadept/",
+      "search": [
+        "Cidade FM"
+      ],
+      "expectedHost": "cidade.fm",
+      "sources": []
+    },
+    {
+      "id": "rfm-pt",
+      "name": "RFM",
+      "country": "PT",
+      "city": "Lisboa",
+      "zone": "Europe/Lisbon",
+      "languages": [
+        "pt-PT"
+      ],
+      "homepage": "https://rfm.pt/",
+      "reference": "https://onlineradiobox.com/pt/rfmlisbon/",
+      "search": [
+        "RFM"
+      ],
+      "expectedHost": "rfm.pt",
+      "sources": []
+    },
+    {
+      "id": "djx-us",
+      "name": "99.7 DJX · WDJX",
+      "country": "US",
+      "city": "Louisville",
+      "zone": "America/Kentucky/Louisville",
+      "languages": [
+        "en-US"
+      ],
+      "homepage": "https://www.wdjx.com/",
+      "reference": "https://onlineradiobox.com/us/wdjx/",
+      "search": [
+        "WDJX",
+        "99.7 DJX"
+      ],
+      "expectedHost": "wdjx.com",
+      "sources": []
+    }
+  ],
+  "profiles": [
+    {
+      "id": "en",
+      "label": "English",
+      "favorites": [
+        "fresh-ca",
+        "kiss-pt"
+      ],
+      "defaultStationId": "fresh-ca",
+      "rules": [
+        {
+          "id": "kiss-breakfast",
+          "stationId": "kiss-pt",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "zone": "Europe/Lisbon",
+          "start": "08:00",
+          "end": "12:00",
+          "priority": 10,
+          "enabled": true,
+          "label": "Breakfast Show"
+        },
+        {
+          "id": "fresh-morning",
+          "stationId": "fresh-ca",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "zone": "America/Toronto",
+          "start": "05:30",
+          "end": "10:00",
+          "priority": 20,
+          "enabled": true,
+          "label": "Fresh Mornings with Tara"
+        },
+        {
+          "id": "fresh-evening",
+          "stationId": "fresh-ca",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "zone": "America/Toronto",
+          "start": "15:00",
+          "end": "18:00",
+          "priority": 20,
+          "enabled": true,
+          "label": "The Hot Mic with Kat & Dave"
+        }
+      ]
+    },
+    {
+      "id": "pt-PT",
+      "label": "Português (Portugal)",
+      "favorites": [
+        "comercial-pt",
+        "cidade-pt",
+        "rfm-pt"
+      ],
+      "defaultStationId": "cidade-pt",
+      "rules": [
+        {
+          "id": "comercial-morning",
+          "stationId": "comercial-pt",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "zone": "Europe/Lisbon",
+          "start": "07:00",
+          "end": "10:00",
+          "priority": 10,
+          "enabled": true,
+          "label": "Manhãs da Comercial"
+        },
+        {
+          "id": "rfm-lunch",
+          "stationId": "rfm-pt",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "zone": "Europe/Lisbon",
+          "start": "12:00",
+          "end": "14:00",
+          "priority": 10,
+          "enabled": true,
+          "label": "Pausa para almoço"
+        },
+        {
+          "id": "comercial-afternoon",
+          "stationId": "comercial-pt",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "zone": "Europe/Lisbon",
+          "start": "16:00",
+          "end": "19:00",
+          "priority": 10,
+          "enabled": true,
+          "label": "Já Se Faz Tarde"
+        }
+      ]
+    }
+  ]
+}

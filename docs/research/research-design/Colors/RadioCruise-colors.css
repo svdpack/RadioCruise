@@ -1,0 +1,81 @@
+/* RadioCruise · 1.0
+   html[data-theme="light"] або html[data-theme="dark"].
+   Системна тема, якщо атрибуту немає або його значення system.
+   Палітра для WebView. Нативне меню трея оформлює ОС.
+   --rc-brand-* відтворюють характер іконки й призначені для декору.
+   Для тексту та елементів керування використовуй семантичні змінні.
+*/
+:root {
+  --rc-brand-graphite: #101214;
+  --rc-brand-silver: #F2F3F5;
+  --rc-brand-wave: #4AAEFF;
+  --rc-brand-signal: #FF902B;
+}
+
+:root {
+  color-scheme: light;
+  --rc-bg: #F3F6FA; /* Фон вікна */
+  --rc-surface: #FFFFFF; /* Панелі */
+  --rc-hover: #E9EFF6; /* Наведення у списку */
+  --rc-text: #142235; /* Текст */
+  --rc-muted: #52647A; /* Підписи */
+  --rc-line: #D7E0EB; /* Декоративні роздільники */
+  --rc-outline: #758399; /* Межі полів і порожня частина повзунка */
+  --rc-primary: #0965BC; /* Керування */
+  --rc-primary-hover: #0656A6; /* Наведення на основну кнопку */
+  --rc-primary-pressed: #074789; /* Натиснута основна кнопка */
+  --rc-on-primary: #FFFFFF; /* Напис та піктограма на основній кнопці */
+  --rc-selection: #E1EFFF; /* Вибраний рядок */
+  --rc-focus: #0059B2; /* Фокус клавіатури */
+  --rc-live: #AC4700; /* Ефір */
+  --rc-live-bg: #FFF0DC; /* Тло індикатора ефіру */
+  --rc-success: #147047; /* Успішне збереження */
+  --rc-warning: #855600; /* Попередження */
+  --rc-error: #B5233B; /* Помилки */
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --rc-bg: #101419; /* Фон вікна */
+  --rc-surface: #1A2028; /* Панелі */
+  --rc-hover: #252E38; /* Наведення у списку */
+  --rc-text: #F1F5F9; /* Текст */
+  --rc-muted: #ABBBCE; /* Підписи */
+  --rc-line: #323E4C; /* Декоративні роздільники */
+  --rc-outline: #7F91A7; /* Межі полів і порожня частина повзунка */
+  --rc-primary: #59B6FF; /* Керування */
+  --rc-primary-hover: #80C8FF; /* Наведення на основну кнопку */
+  --rc-primary-pressed: #3AA2F1; /* Натиснута основна кнопка */
+  --rc-on-primary: #0B1C2C; /* Напис та піктограма на основній кнопці */
+  --rc-selection: #153453; /* Вибраний рядок */
+  --rc-focus: #82CEFF; /* Фокус клавіатури */
+  --rc-live: #FF9B40; /* Ефір */
+  --rc-live-bg: #392617; /* Тло індикатора ефіру */
+  --rc-success: #67D8A5; /* Успішне збереження */
+  --rc-warning: #FFD579; /* Попередження */
+  --rc-error: #FF8996; /* Помилки */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    color-scheme: dark;
+    --rc-bg: #101419; /* Фон вікна */
+    --rc-surface: #1A2028; /* Панелі */
+    --rc-hover: #252E38; /* Наведення у списку */
+    --rc-text: #F1F5F9; /* Текст */
+    --rc-muted: #ABBBCE; /* Підписи */
+    --rc-line: #323E4C; /* Декоративні роздільники */
+    --rc-outline: #7F91A7; /* Межі полів і порожня частина повзунка */
+    --rc-primary: #59B6FF; /* Керування */
+    --rc-primary-hover: #80C8FF; /* Наведення на основну кнопку */
+    --rc-primary-pressed: #3AA2F1; /* Натиснута основна кнопка */
+    --rc-on-primary: #0B1C2C; /* Напис та піктограма на основній кнопці */
+    --rc-selection: #153453; /* Вибраний рядок */
+    --rc-focus: #82CEFF; /* Фокус клавіатури */
+    --rc-live: #FF9B40; /* Ефір */
+    --rc-live-bg: #392617; /* Тло індикатора ефіру */
+    --rc-success: #67D8A5; /* Успішне збереження */
+    --rc-warning: #FFD579; /* Попередження */
+    --rc-error: #FF8996; /* Помилки */
+  }
+}
