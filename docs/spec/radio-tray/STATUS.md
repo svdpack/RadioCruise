@@ -6,7 +6,7 @@ frontend: complex
 design_status: approved
 design_approved_at: 2026-12-29T20:34:59+00:00
 current_change:
-updated: 2026-12-29T20:48:53+00:00
+updated: 2026-12-29T21:00:07+00:00
 ---
 # RadioCruise — status
 
@@ -35,3 +35,4 @@ Keep approval evidence and parser fields/phase checkboxes intact. -->
 - 2026-12-29T19:56:16+00:00 — owner changed the concept (minimal player, library vs My stations); prototype 2, icon set and feedback.md ready, waiting for approval
 - 2026-12-29T20:26:03+00:00 — prototype 3 after the second round of feedback, waiting for explicit approval
 - 2026-12-29T20:34:59+00:00 — owner approved the design in chat ("I approve the design", translated): prototype 3
+- 2026-12-29T21:00:07+00:00 — the owner named the project account `svdpack`: commit author and identifier `io.github.svdpack.radiocruise`

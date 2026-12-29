@@ -22,7 +22,7 @@ itself, EUIPO and the Portuguese register were not checked. Look again before an
 
 ## Identifier
 
-**`io.github.<owner's GitHub login>.radiocruise`**
+**`io.github.svdpack.radiocruise`**
 
 - It claims only an account the owner controls. `com.radiocruise…` would claim someone else's domain, and
   `app.radiocruise…` one the owner does not have.
@@ -36,11 +36,11 @@ itself, EUIPO and the Portuguese register were not checked. Look again before an
 Everything in the history becomes public, not just the latest files.
 
 **Done before the build (D-023):** the documents were cleared of personal details, and the repository gets a fresh
-history with GitHub's noreply address.
+history. Its commits carry the separate GitHub account made for the project, `svdpack`, not the owner's personal one.
 
 **Rules from then on:**
 
-- Commits use the noreply address. GitHub's option to
+- Commits use the name and e-mail of the project account, set only in this repository's git config. GitHub's option to
   [block pushes that expose a private e-mail](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/blocking-command-line-pushes-that-expose-your-personal-email-address)
   is worth turning on, but it checks only the most recent commit.
 - Local tool and editor folders (`.claude/`, `.openidea/`) must be in `.gitignore`, not only in a local exclude file. The file
@@ -50,7 +50,8 @@ history with GitHub's noreply address.
 **The check still happens in `publish-preparation`**, because more commits will exist by then. An agent runs it and
 reports before the owner pushes:
 
-1. authors and committers of every commit use the noreply address;
+1. authors and committers of every commit are the project account; the first commit has a neutral
+   `radiocruise.invalid` author, which is also fine;
 2. every file in every commit, not only the current ones, is searched for keys, tokens, e-mail addresses, names,
    account names and home-folder paths, with a secret scanner and a text search;
 3. no local tool folders, probe output, users' station lists or files with station logos are in the history;

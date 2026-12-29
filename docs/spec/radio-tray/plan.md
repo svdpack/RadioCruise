@@ -48,7 +48,7 @@ These become `Owner gate:`, `Owner action:` or `Owner decision:` tasks inside th
 | Change | Task |
 |---|---|
 | publish-preparation | **decision**: confirm the 11 stations of the public list. It comes this early because their addresses are already in the research documents, which the first push publishes |
-| publish-preparation | **action**: create the public repository, tell the GitHub login used in the identifier, read the report of the private-data check, push |
+| publish-preparation | **action**: create the public repository under the GitHub account `svdpack`, read the report of the private-data check, push |
 | station-list | **decision**: confirm the list with its icon addresses, above all the four left empty |
 | player-window | **gate**: try the player on a real Ubuntu desktop |
 | macos-app | **action**: install on a Mac from a local build and from a download, check sound and the menu bar |

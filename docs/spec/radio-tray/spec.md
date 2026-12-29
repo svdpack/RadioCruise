@@ -674,7 +674,7 @@ does not deliver icon clicks by default.
 If mpv is missing, the application opens and explains how to install it. It never downloads
 executables.
 
-**Identity.** Name RadioCruise, identifier `io.github.<owner's GitHub login>.radiocruise` (D-014). It fixes the
+**Identity.** Name RadioCruise, identifier `io.github.svdpack.radiocruise` (D-014). It fixes the
 settings folder, so the login must be known before the first installable build. The check of the name is in
 [release-preparation.md](../../research/release-preparation.md).
 
@@ -688,8 +688,8 @@ possible only after the project has an Apple Developer account.
 - A public GitHub repository under MIT (D-001, D-015). The copyright line names "RadioCruise contributors". The owner creates it and pushes; agents never push.
 - Standard GitHub runners, free for public repositories, build and test on Ubuntu and compile for macOS from
   the first push. Windows joins in its own change.
-- The repository contains code and all project documents, with a fresh history and GitHub's noreply address
-  (D-023). Documents have been cleared of personal details. Before the first push an agent checks the whole
+- The repository contains code and all project documents, with a fresh history and the separate project
+  account `svdpack` as the commit author (D-023). Documents have been cleared of personal details. Before the first push an agent checks the whole
   history once more, using the list in [release-preparation.md](../../research/release-preparation.md).
 - The README links to the generated playlist and states: no affiliation with the stations, no recording or
   relaying, and how a station can ask to be removed.
